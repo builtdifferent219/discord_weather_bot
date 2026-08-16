@@ -1,0 +1,12 @@
+# Ignore environment variables (contains your secret keys!)
+.env
+
+# Ignore Python cache and build files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+venv/
+env/
+ENV/
